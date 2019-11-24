@@ -1,0 +1,1 @@
+[Play the game.](https://hircinus.github.io/fighter/combat.html)
