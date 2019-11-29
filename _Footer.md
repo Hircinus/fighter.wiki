@@ -1,1 +1,1 @@
-[Play the game.](https://hircinus.github.io/fighter/combat.html)
+[Play the game.](http://hircinus.000webhostapp.com/)
